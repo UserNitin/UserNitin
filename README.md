@@ -35,7 +35,7 @@ me = {
     "name": "Nitin",
     "role": "Python Developer & Aspiring Data Engineer",
     "education": "MCA - Data Science",
-    "location": "India 🇮🇳",
+    "location": "India",
     "currently_learning": [
         "Data Engineering concepts",
         "Python and advanced SQL",
@@ -57,7 +57,7 @@ me = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,mysql,qt,pygame,git,github&perline=7&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,django,mysql,qt,git,github&perline=6&theme=dark" alt="tech stack" />
 </p>
 
 ---
