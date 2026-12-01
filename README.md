@@ -6,7 +6,7 @@
 
 <!-- ===== 3D ANIMATED HEADER ===== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f24,50:4c1d95,100:1e3a8a&height=260&section=header&text=Hi%2C%20I'm%20Nitin&fontSize=62&fontColor=ffffff&fontAlignY=38&stroke=a78bfa&strokeWidth=2&animation=fadeIn&desc=Python%20Developer%20%26%20Aspiring%20Data%20Engineer&descAlignY=60&descSize=20" alt="header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f24,50:4c1d95,100:1e3a8a&height=260&section=header&text=Hi%2C%20I'm%20Nitin&fontSize=62&fontColor=ffffff&fontAlignY=38&stroke=a78bfa&strokeWidth=2&animation=fadeIn&desc=Python%20Developer%20and%20Aspiring%20Data%20Engineer&descAlignY=60&descSize=20" alt="header" />
 </p>
 
 <!-- ===== TYPING ANIMATION ===== -->
